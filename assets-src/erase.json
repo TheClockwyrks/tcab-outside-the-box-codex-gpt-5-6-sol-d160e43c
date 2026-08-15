@@ -1,0 +1,21 @@
+[
+  {
+    "op": "add_voice",
+    "name": "e",
+    "wave": "noise",
+    "freq": 440.0,
+    "gain": -28.0,
+    "pan": 0.0,
+    "start_ms": 0.0,
+    "dur_ms": 220.0
+  },
+  {
+    "op": "set_envelope",
+    "voice": "e",
+    "attack_ms": null,
+    "decay_ms": null,
+    "sustain": null,
+    "release_ms": null,
+    "env": "linear"
+  }
+]
